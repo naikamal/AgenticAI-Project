@@ -1,0 +1,10 @@
+{"query": "What is the capital of France?", "gold": "Paris", "pred": "Answer: Paris", "correct": true}
+{"query": "Who wrote Hamlet?", "gold": "William Shakespeare", "pred": "Answer: William Shakespeare", "correct": true}
+{"query": "What is the chemical symbol for water?", "gold": "H2O", "pred": "Answer: H2O", "correct": true}
+{"query": "Who painted the Mona Lisa?", "gold": "Leonardo da Vinci", "pred": "Answer: Leonardo da Vinci", "correct": true}
+{"query": "What is the capital of Japan?", "gold": "Tokyo", "pred": "Answer: Tokyo", "correct": true}
+{"query": "Who discovered gravity?", "gold": "Isaac Newton", "pred": "Answer: Isaac Newton in the late 17th century through his work on universal gravitation and laws of motion. However, he built upon earlier insights by scientists like Galileo Galilei who conducted experiments that challenged Aristotle's views on falling objects. The conceptual understanding of gravity evolved over time with contributions from various thinkers before Newton formalized the theory as we understand it today.", "correct": true}
+{"query": "What is the largest planet in the Solar System?", "gold": "Jupiter", "pred": "Answer: Jupiter", "correct": true}
+{"query": "Who is the founder of Microsoft?", "gold": "Bill Gates", "pred": "Answer: Bill Gates", "correct": true}
+{"query": "What is the boiling point of water in Celsius?", "gold": "100", "pred": "Answer: 100\u00b0C", "correct": true}
+{"query": "Who wrote Macbeth?", "gold": "William Shakespeare", "pred": "Answer: William Shakespeare", "correct": true}
